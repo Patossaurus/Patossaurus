@@ -21,7 +21,7 @@ Designer de UX/UI em Sorocaba (SP). Passei os últimos anos desenhando software 
 <summary><b>🇺🇸 In English</b></summary>
 <br>
 
-UX/UI designer from Sorocaba, Brazil, now making games. For 6 years I've designed software for large industries, including Brazil's 10 largest agribusiness and chemical companies. Now I'm bringing that eye to game development: players should get it by playing, not by reading a manual. Two games shipped, two in the works.
+UX/UI designer from Sorocaba, Brazil, now making games. For 6 years I've designed software for large industries, including Brazil's 10 largest agribusiness and chemical companies. Now I'm bringing that eye to game development: players should get it by playing, not by reading a manual. Two games shipped, four in the works.
 
 Off the engine: cooking, other people's games, and pop divas with heavy growls. Ducks, always.
 
@@ -58,10 +58,72 @@ Estratégia satírica: comece com um transmissor velho num subsolo de Minas Gera
 </tr>
 </table>
 
-## 🔧 Na bancada · In the works
+## 🤫 Spoilers · Em produção
 
-- **The Last Lighthouse** · terror no farol da Pedra Muda: sete noites, barcos pedindo luz e algo embaixo da água.<br><sub><i>Seven nights at a lighthouse, boats asking for light, something under the water.</i></sub>
-- **Arctic Station** · triagem em primeira pessoa numa estação antártica, em 1986.<br><sub><i>First-person triage at an Antarctic station, 1986.</i></sub>
+<sub>Trechos dos jogos que ainda estão na bancada. Clique em <b>spoiler</b> por sua conta e risco. · <i>Sneak peeks of games in the works.</i></sub>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<img src="assets/spoilers/last-stop.gif" alt="Um trem com as janelas acesas atravessa uma ponte sobre a água, à noite. Legenda: o trem não para.">
+
+### LAST STOP
+
+Horror psicológico de inspeção: sete noites como chefe de um trem que não pode parar.
+
+<sub><i>Psychological inspection horror: seven nights as the conductor of a train that can't stop.</i></sub>
+
+<details><summary><b>spoiler</b></summary>
+<br>
+<i>“A luz volta. A poltrona 3-A está vazia.”</i>
+</details>
+</td>
+<td width="50%" valign="top">
+<img src="assets/spoilers/the-last-lighthouse.gif" alt="Uma mão bate no vidro do farol, um navio aderna e afunda entre as pedras, o vidro racha e uma criatura grita.">
+
+### THE LAST LIGHTHOUSE
+
+Sete noites cuidando do farol da Pedra Muda. Barcos pedem passagem pelo rádio. Alguns são gente.
+
+<sub><i>Seven nights keeping a lighthouse. Boats ask for passage over the radio. Some of them are people.</i></sub>
+
+<details><summary><b>spoiler</b></summary>
+<br>
+<i>“A luz que guia um barco também mostra a torre para o que vive embaixo da água.”</i>
+</details>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<img src="assets/spoilers/arctic-station.gif" alt="Um homem de parca na comporta diz que se lembra do caminho e se desfaz em pixels. Texto: quem volta se lembra do que nunca viveu.">
+
+### ARCTIC STATION
+
+Horror de inspeção numa comporta da Antártida, 1986. Você decide quem pode voltar para dentro.
+
+<sub><i>Inspection horror at an Antarctic airlock, 1986. You decide who gets back inside.</i></sub>
+
+<details><summary><b>spoiler</b></summary>
+<br>
+<i>“A equipe C nunca saiu da base.”</i>
+</details>
+</td>
+<td width="50%" valign="top">
+<img src="assets/spoilers/do-not-deliver.gif" alt="Um entregador em pixel art leva um pacote por um corredor escuro de prédio até uma moradora, visto por câmeras de segurança.">
+
+### DO NOT DELIVER
+
+Horror cósmico incremental: um entregador da madrugada transforma o pior emprego do mundo num império logístico que alimenta um prédio que cresce sozinho.
+
+<sub><i>Incremental cosmic horror: a night courier turns the worst job in the world into a logistics empire that feeds a building that grows on its own.</i></sub>
+
+<details><summary><b>spoiler</b></summary>
+<br>
+<i>Alguns moradores não têm rosto.</i>
+</details>
+</td>
+</tr>
+</table>
 
 ## 🧰 Ferramentas · Tools
 
