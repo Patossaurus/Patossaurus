@@ -47,7 +47,7 @@ Horror de recepção num hotel que só hospeda monstros. O problema são os impo
 
 <sub>🦆 Repare no pato em cima do monitor. · <i>Spot the duck.</i></sub>
 
-<a href="https://github.com/Patossaurus/hellcome-to-transylvania-jogo/releases/latest"><img src="https://img.shields.io/badge/baixar%20para%20Windows-FFC83D?style=for-the-badge" alt="Baixar para Windows"></a>
+<a href="https://github.com/Patossaurus/hellcome-to-transylvania-jogo#comprar"><img src="https://img.shields.io/badge/em%20breve%20no%20itch.io-FFC83D?style=for-the-badge&logo=itchdotio&logoColor=120E14" alt="Em breve à venda no itch.io"></a>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/Patossaurus/frequencia-nacional-jogo"><img src="https://raw.githubusercontent.com/Patossaurus/frequencia-nacional-jogo/main/fotos/sala.jpg" alt="A sala de controle cheia de monitores CRT, com Seu Nonato segurando uma antena de rádio improvisada."></a>
