@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 96" width="1280" height="96" role="img" aria-labelledby="t" shape-rendering="crispEdges">
+  <title id="t">Um pato amarelo nadando da esquerda para a direita.</title>
+  <style>
+.lid{opacity:0;animation:blink 4.2s steps(1) infinite}
+@keyframes blink{0%,93%{opacity:0}94%,97%{opacity:1}98%,100%{opacity:0}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+
+.swim{animation:swim 22s linear infinite}
+@keyframes swim{from{transform:translateX(-120px)}to{transform:translateX(1320px)}}
+.bob{animation:bob 1.4s steps(1) infinite}
+@keyframes bob{0%,49%{transform:translateY(0)}50%,100%{transform:translateY(3px)}}
+.sea{animation:sea 2.4s steps(8) infinite}
+@keyframes sea{to{transform:translateX(-32px)}}
+</style>
+  <defs><clipPath id="above"><rect width="1280" height="72"/></clipPath></defs>
+  <g clip-path="url(#above)">
+    <g class="swim"><g class="bob"><g transform="translate(0 22)"><g transform="translate(78 0) scale(-1 1)"><path d="M18 0h18v3h-18zM15 3h3v3h-3zM36 3h3v3h-3zM12 6h3v3h-3zM39 6h3v3h-3zM12 9h3v3h-3zM39 9h3v3h-3zM12 12h3v3h-3zM39 12h3v3h-3zM3 15h12v3h-12zM39 15h3v3h-3zM0 18h3v3h-3zM39 18h3v3h-3zM0 21h3v3h-3zM39 21h3v3h-3zM69 21h6v3h-6zM3 24h18v3h-18zM39 24h3v3h-3zM66 24h3v3h-3zM72 24h3v3h-3zM15 27h3v3h-3zM39 27h24v3h-24zM72 27h3v3h-3zM12 30h3v3h-3zM72 30h3v3h-3zM9 33h3v3h-3zM72 33h3v3h-3zM9 36h3v3h-3zM72 36h3v3h-3zM9 39h3v3h-3zM72 39h3v3h-3zM9 42h3v3h-3zM72 42h3v3h-3zM12 45h3v3h-3zM69 45h3v3h-3zM12 48h3v3h-3zM69 48h3v3h-3zM15 51h3v3h-3zM66 51h3v3h-3zM18 54h48v3h-48z" fill="#2b1606"/><path d="M18 3h18v3h-18zM15 6h3v3h-3zM24 6h15v3h-15zM15 9h3v3h-3zM21 9h18v3h-18zM15 12h9v3h-9zM30 12h9v3h-9zM15 15h9v3h-9zM30 15h9v3h-9zM18 18h21v3h-21zM21 21h18v3h-18zM21 24h18v3h-18zM69 24h3v3h-3zM18 27h21v3h-21zM63 27h9v3h-9zM15 30h3v3h-3zM27 30h45v3h-45zM12 33h24v3h-24zM57 33h15v3h-15zM12 36h21v3h-21zM63 36h9v3h-9zM12 39h21v3h-21zM63 39h9v3h-9zM12 42h24v3h-24zM63 42h9v3h-9zM15 45h54v3h-54zM21 48h42v3h-42z" fill="#ffc83d"/><path d="M18 6h6v3h-6zM18 9h3v3h-3zM18 30h9v3h-9z" fill="#fff0a3"/><path d="M24 12h3v3h-3zM24 15h6v3h-6z" fill="#1a0d04"/><path d="M27 12h3v3h-3z" fill="#ffffff"/><path d="M3 18h15v3h-15zM18 21h3v3h-3z" fill="#ff8a1f"/><path d="M3 21h15v3h-15z" fill="#d9601a"/><path d="M36 33h21v3h-21zM33 36h30v3h-30zM33 39h30v3h-30zM36 42h27v3h-27zM15 48h6v3h-6zM63 48h6v3h-6zM18 51h48v3h-48z" fill="#e8a21c"/><g class="lid"><path d="M24 12h6v3h-6z" fill="#ffc83d"/><path d="M24 15h6v3h-6z" fill="#1a0d04"/></g></g></g>
+      <rect x="-26" y="68" width="12" height="3" fill="#4a8fc4" opacity=".7"/>
+      <rect x="-50" y="68" width="8" height="3" fill="#4a8fc4" opacity=".4"/>
+    </g></g>
+  </g>
+  <g class="sea"><path d="M-24 70h12v4h-12zM8 70h12v4h-12zM40 70h12v4h-12zM72 70h12v4h-12zM104 70h12v4h-12zM136 70h12v4h-12zM168 70h12v4h-12zM200 70h12v4h-12zM232 70h12v4h-12zM264 70h12v4h-12zM296 70h12v4h-12zM328 70h12v4h-12zM360 70h12v4h-12zM392 70h12v4h-12zM424 70h12v4h-12zM456 70h12v4h-12zM488 70h12v4h-12zM520 70h12v4h-12zM552 70h12v4h-12zM584 70h12v4h-12zM616 70h12v4h-12zM648 70h12v4h-12zM680 70h12v4h-12zM712 70h12v4h-12zM744 70h12v4h-12zM776 70h12v4h-12zM808 70h12v4h-12zM840 70h12v4h-12zM872 70h12v4h-12zM904 70h12v4h-12zM936 70h12v4h-12zM968 70h12v4h-12zM1000 70h12v4h-12zM1032 70h12v4h-12zM1064 70h12v4h-12zM1096 70h12v4h-12zM1128 70h12v4h-12zM1160 70h12v4h-12zM1192 70h12v4h-12zM1224 70h12v4h-12zM1256 70h12v4h-12zM1288 70h12v4h-12zM1320 70h12v4h-12zM1352 70h12v4h-12zM-32 74h8v4h-8zM-12 74h20v4h-20zM20 74h20v4h-20zM52 74h20v4h-20zM84 74h20v4h-20zM116 74h20v4h-20zM148 74h20v4h-20zM180 74h20v4h-20zM212 74h20v4h-20zM244 74h20v4h-20zM276 74h20v4h-20zM308 74h20v4h-20zM340 74h20v4h-20zM372 74h20v4h-20zM404 74h20v4h-20zM436 74h20v4h-20zM468 74h20v4h-20zM500 74h20v4h-20zM532 74h20v4h-20zM564 74h20v4h-20zM596 74h20v4h-20zM628 74h20v4h-20zM660 74h20v4h-20zM692 74h20v4h-20zM724 74h20v4h-20zM756 74h20v4h-20zM788 74h20v4h-20zM820 74h20v4h-20zM852 74h20v4h-20zM884 74h20v4h-20zM916 74h20v4h-20zM948 74h20v4h-20zM980 74h20v4h-20zM1012 74h20v4h-20zM1044 74h20v4h-20zM1076 74h20v4h-20zM1108 74h20v4h-20zM1140 74h20v4h-20zM1172 74h20v4h-20zM1204 74h20v4h-20zM1236 74h20v4h-20zM1268 74h20v4h-20zM1300 74h20v4h-20zM1332 74h20v4h-20zM1364 74h12v4h-12z" fill="#4a8fc4"/></g>
+  <rect y="82" width="1280" height="3" fill="#4a8fc4" opacity=".35"/>
+</svg>
