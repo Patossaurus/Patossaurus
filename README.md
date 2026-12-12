@@ -58,7 +58,7 @@ Estratégia satírica: comece com um transmissor velho num subsolo de Minas Gera
 
 <sub>Satirical strategy: start with an old transmitter in a basement and fight rival organizations for a fake Brazil's airwaves.</sub>
 
-<a href="https://github.com/Patossaurus/frequencia-nacional-jogo/releases/latest"><img src="https://img.shields.io/badge/baixar%20para%20Windows%20e%20macOS-FFC83D?style=for-the-badge" alt="Baixar para Windows e macOS"></a>
+<a href="https://patossaur.itch.io/frequencia-nacional"><img src="https://img.shields.io/badge/comprar%20no%20itch.io%20%C2%B7%20US%24%205-FFC83D?style=for-the-badge&logo=itchdotio&logoColor=120E14" alt="Comprar no itch.io por US$ 5"></a>
 </td>
 </tr>
 </table>
