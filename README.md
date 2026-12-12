@@ -21,9 +21,13 @@ Designer de UX/UI em Sorocaba (SP). Passei os últimos anos desenhando software 
 <summary><b>🇺🇸 In English</b></summary>
 <br>
 
-UX/UI designer from Sorocaba, Brazil, now making games. For 6 years I've designed software for large industries, including Brazil's 10 largest agribusiness and chemical companies. Now I'm bringing that eye to game development: players should get it by playing, not by reading a manual. Two games shipped, four in the works.
+UX/UI designer from Sorocaba, Brazil. I've spent the last few years designing software for people who rely on data to make strategic decisions, and now I'm designing for people like us.
 
-Off the engine: cooking, other people's games, and pop divas with heavy growls. Ducks, always.
+- **6 years · UX/UI** · mostly for large industries. I've created software and solutions for Brazil's 10 largest agribusiness and chemical companies.
+
+> **Players should get it by playing, not by reading a manual.**
+
+Off the engine: cooking, other people's games, and pop divas with heavy growls.
 
 </details>
 
