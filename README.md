@@ -11,7 +11,7 @@
 
 ## Oi, eu sou o Pedro 🦆
 
-Designer de UX/UI em Sorocaba (SP). Passei os últimos anos desenhando software para quem não pode errar, e agora estou aprendendo a desenhar pra quem quer levar um susto (ou dominar o Brasil pelo rádio).
+Designer de UX/UI em Sorocaba (SP). Passei os últimos anos desenhando software para quem depende de dados para decisões estratégicas, e agora estou desenhando pra gente como a gente.
 
 - **há 6 anos · UX/UI** · principalmente para grandes indústrias. Já criei softwares e soluções para as 10 maiores empresas de agro e química do Brasil.
 - **agora · jogos** · levo o mesmo olhar para a engine. Dois jogos lançados e dois na bancada.
