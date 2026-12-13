@@ -134,8 +134,6 @@ Horror cósmico incremental: um entregador da madrugada transforma o pior empreg
 
 ---
 
-<p align="center"><sub>Fora da engine: cozinha, jogos dos outros e divas pop com gutural pesado.</sub></p>
-
 <p align="center">
   <img src="assets/rodape.svg" width="100%" alt="Um pato amarelo nadando da esquerda para a direita.">
 </p>
