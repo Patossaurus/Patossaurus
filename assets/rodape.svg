@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 96" width="1280" height="96" role="img" aria-labelledby="t" shape-rendering="crispEdges">
-  <title id="t">Um pato amarelo nadando da esquerda para a direita.</title>
+  <title id="t">A yellow duck swimming from left to right.</title>
   <style>
 .lid{opacity:0;animation:blink 4.2s steps(1) infinite}
 @keyframes blink{0%,93%{opacity:0}94%,97%{opacity:1}98%,100%{opacity:0}}
