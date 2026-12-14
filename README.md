@@ -82,6 +82,15 @@ A horde-survival roguelite in a besieged medieval fortress: something fell from 
 <a href="https://patossaur.itch.io/torment-aliens"><img src="https://img.shields.io/badge/buy%20on%20itch.io%20%C2%B7%20%242.90-FFC83D?style=for-the-badge&logo=itchdotio&logoColor=120E14" alt="Buy on itch.io for $2.90"></a>
 </td>
 <td width="50%" valign="top">
+<a href="https://github.com/Patossaurus/chestbound-jogo"><img src="https://raw.githubusercontent.com/Patossaurus/chestbound-jogo/main/fotos/01-mimic-king.jpg" alt="A voxel hero hitting the giant Mimic King chest, huge damage numbers popping over the lock."></a>
+
+### [Chestbound](https://github.com/Patossaurus/chestbound-jogo)
+
+A voxel loot roguelite about opening chests: crack open islands full of chests and mimics, grow a 556-node talent tree and take down eight guardians.
+
+<sub>Windows and Mac · in English and Brazilian Portuguese · free demo in the browser</sub>
+
+<a href="https://patossaur.itch.io/chestbound"><img src="https://img.shields.io/badge/buy%20on%20itch.io%20%C2%B7%20%241.90-FFC83D?style=for-the-badge&logo=itchdotio&logoColor=120E14" alt="Buy on itch.io for $1.90"></a>
 </td>
 </tr>
 </table>
