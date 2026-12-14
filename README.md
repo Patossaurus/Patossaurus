@@ -58,6 +58,15 @@ Psychological inspection horror: seven nights as the conductor of a train that c
 <a href="https://patossaur.itch.io/last-stop"><img src="https://img.shields.io/badge/buy%20on%20itch.io%20%C2%B7%20%245-FFC83D?style=for-the-badge&logo=itchdotio&logoColor=120E14" alt="Buy on itch.io for $5"></a>
 </td>
 <td width="50%" valign="top">
+<a href="https://github.com/Patossaurus/cinder-snake-jogo"><img src="https://raw.githubusercontent.com/Patossaurus/cinder-snake-jogo/main/fotos/03-frostfield-boss.jpg" alt="A long green snake coiling around the Quartz Bear boss on a snowy, fire-lit arena."></a>
+
+### [Cinder Snake](https://github.com/Patossaurus/cinder-snake-jogo)
+
+A snake roguelite with a fire-lit miniature look: grow in a procedural world, pick mutations and loop around the ten shrine bosses to bring them down.
+
+<sub>Windows and Mac · in English and Brazilian Portuguese</sub>
+
+<a href="https://patossaur.itch.io/cinder-snake"><img src="https://img.shields.io/badge/buy%20on%20itch.io%20%C2%B7%20%242.90-FFC83D?style=for-the-badge&logo=itchdotio&logoColor=120E14" alt="Buy on itch.io for $2.90"></a>
 </td>
 </tr>
 </table>
