@@ -53,7 +53,7 @@ Satirical strategy: start with an old transmitter in a basement in Minas Gerais 
 
 Psychological inspection horror: seven nights as the conductor of a train that can't stop. Some passengers come back from the water with the same face, the same name and the same ticket.
 
-<sub>Windows and Mac · in Brazilian Portuguese · 🦆 Spot the duck on top of the camera monitor.</sub>
+<sub>Windows and Mac · in English and Brazilian Portuguese · 🦆 Spot the duck on top of the camera monitor.</sub>
 
 <a href="https://patossaur.itch.io/last-stop"><img src="https://img.shields.io/badge/buy%20on%20itch.io%20%C2%B7%20%245-FFC83D?style=for-the-badge&logo=itchdotio&logoColor=120E14" alt="Buy on itch.io for $5"></a>
 </td>
