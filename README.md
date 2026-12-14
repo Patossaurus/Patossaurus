@@ -69,6 +69,21 @@ A snake roguelite with a fire-lit miniature look: grow in a procedural world, pi
 <a href="https://patossaur.itch.io/cinder-snake"><img src="https://img.shields.io/badge/buy%20on%20itch.io%20%C2%B7%20%242.90-FFC83D?style=for-the-badge&logo=itchdotio&logoColor=120E14" alt="Buy on itch.io for $2.90"></a>
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Patossaurus/torment-aliens-jogo"><img src="https://raw.githubusercontent.com/Patossaurus/torment-aliens-jogo/main/fotos/the-horde.gif" alt="A guardian in plate armour in the middle of a horde of many-legged invaders, purple and gold skills bursting around him on the stones of a fortress."></a>
+
+### [Torment Aliens](https://github.com/Patossaurus/torment-aliens-jogo)
+
+A horde-survival roguelite in a besieged medieval fortress: something fell from the sky on Valterra, and every night the guardians climb out of the well to hold the walls until dawn.
+
+<sub>Windows and Mac · in English and Brazilian Portuguese · in development</sub>
+
+<a href="https://patossaur.itch.io/torment-aliens"><img src="https://img.shields.io/badge/buy%20on%20itch.io%20%C2%B7%20%242.90-FFC83D?style=for-the-badge&logo=itchdotio&logoColor=120E14" alt="Buy on itch.io for $2.90"></a>
+</td>
+<td width="50%" valign="top">
+</td>
+</tr>
 </table>
 
 ## 🔧 In development
