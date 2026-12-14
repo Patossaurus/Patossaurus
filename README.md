@@ -45,6 +45,21 @@ Satirical strategy: start with an old transmitter in a basement in Minas Gerais 
 <a href="https://patossaur.itch.io/frequencia-nacional"><img src="https://img.shields.io/badge/buy%20on%20itch.io%20%C2%B7%20%245-FFC83D?style=for-the-badge&logo=itchdotio&logoColor=120E14" alt="Buy on itch.io for $5"></a>
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Patossaurus/last-stop-jogo"><img src="https://raw.githubusercontent.com/Patossaurus/last-stop-jogo/main/fotos/pull-the-lever.gif" alt="The conductor's cabin at night: Evaristo, an old man in a suit, at the desk with his ticket, the lever that opens the outside door and a rubber duck on top of the camera monitor."></a>
+
+### [LAST STOP](https://github.com/Patossaurus/last-stop-jogo)
+
+Psychological inspection horror: seven nights as the conductor of a train that can't stop. Some passengers come back from the water with the same face, the same name and the same ticket.
+
+<sub>Windows and Mac · in Brazilian Portuguese · 🦆 Spot the duck on top of the camera monitor.</sub>
+
+<a href="https://patossaur.itch.io/last-stop"><img src="https://img.shields.io/badge/buy%20on%20itch.io%20%C2%B7%20%245-FFC83D?style=for-the-badge&logo=itchdotio&logoColor=120E14" alt="Buy on itch.io for $5"></a>
+</td>
+<td width="50%" valign="top">
+</td>
+</tr>
 </table>
 
 ## 🔧 In development
@@ -54,14 +69,6 @@ Satirical strategy: start with an old transmitter in a basement in Minas Gerais 
 <table>
 <tr>
 <td width="50%" valign="top">
-<img src="assets/em-desenvolvimento/last-stop.gif" alt="A train with lit windows crosses a bridge over the water at night. Caption: the train doesn't stop.">
-
-### LAST STOP
-
-Psychological inspection horror: seven nights as the conductor of a train that can't stop.
-
-</td>
-<td width="50%" valign="top">
 <img src="assets/em-desenvolvimento/the-last-lighthouse.gif" alt="A hand bangs on the lighthouse glass, a ship lists and sinks between the rocks, the glass cracks and a creature screams.">
 
 ### THE LAST LIGHTHOUSE
@@ -69,8 +76,6 @@ Psychological inspection horror: seven nights as the conductor of a train that c
 Seven nights keeping the Pedra Muda lighthouse. Boats ask for passage over the radio. Some of them are people.
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <img src="assets/em-desenvolvimento/arctic-station.gif" alt="A man in a parka at the airlock says he remembers the way and dissolves into pixels. Text: whoever comes back remembers what they never lived.">
 
@@ -79,6 +84,8 @@ Seven nights keeping the Pedra Muda lighthouse. Boats ask for passage over the r
 Inspection horror at an Antarctic airlock, 1986. You decide who gets back inside.
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <img src="assets/em-desenvolvimento/do-not-deliver.gif" alt="A pixel-art courier carries a package down a dark apartment hallway to a resident, seen through security cameras.">
 
@@ -86,6 +93,8 @@ Inspection horror at an Antarctic airlock, 1986. You decide who gets back inside
 
 Incremental cosmic horror: a night courier turns the worst job in the world into a logistics empire that feeds a building that grows on its own.
 
+</td>
+<td width="50%" valign="top">
 </td>
 </tr>
 </table>
