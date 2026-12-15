@@ -143,6 +143,12 @@ Incremental cosmic horror: a night courier turns the worst job in the world into
 
 </td>
 <td width="50%" valign="top">
+<img src="assets/em-desenvolvimento/the-hatch-and-the-haggler.png" alt="Work in progress screen in a torch-lit stone dungeon: a hooded merchant with yellow eyes next to the logo The Hatch and The Haggler, a parchment map of the build, and scenes of ring combat, a goblin king boss and 48 monsters.">
+
+### THE HATCH & THE HAGGLER
+
+A dungeon crawler that starts at the merchant's counter. Pack your bag, haggle, and go down the hatch: ten dungeons, ten bosses and a combat ring that punishes bad timing.
+
 </td>
 </tr>
 </table>
