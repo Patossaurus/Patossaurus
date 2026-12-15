@@ -143,6 +143,7 @@ Incremental cosmic horror: a night courier turns the worst job in the world into
 
 </td>
 <td width="50%" valign="top">
+<a href="https://github.com/Patossaurus/the-hatch-and-the-haggler-jogo"><img src="https://raw.githubusercontent.com/Patossaurus/the-hatch-and-the-haggler-jogo/main/fotos/03-the-ring.gif" alt="First-person ring combat against a skeleton guard: a pointer spins around a ring with white and red sections, and hits pop big numbers." width="100%"></a>
 
 ### [THE HATCH & THE HAGGLER](https://github.com/Patossaurus/the-hatch-and-the-haggler-jogo)
 
