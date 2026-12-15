@@ -106,6 +106,15 @@ A cartoon horror horde survivor: one night, one wizard, far too many dead. Eight
 <a href="https://patossaur.itch.io/magus-vs-zombies"><img src="https://img.shields.io/badge/buy%20on%20itch.io%20%C2%B7%20%245-FFC83D?style=for-the-badge&logo=itchdotio&logoColor=120E14" alt="Buy on itch.io for $5"></a>
 </td>
 <td width="50%" valign="top">
+<a href="https://github.com/Patossaurus/night-ward-jogo"><img src="https://raw.githubusercontent.com/Patossaurus/night-ward-jogo/main/fotos/penlight.gif" alt="A gloved hand shines a penlight into a patient's eyes while a stopwatch counts how long the pupil takes to close."></a>
+
+### [Night Ward](https://github.com/Patossaurus/night-ward-jogo)
+
+A clinical horror game played at a desk: seven nights as the night-shift doctor of a small clinic under a silent ship. Talk, examine, compare and sign. Forty patients, five endings.
+
+<sub>Windows · in Brazilian Portuguese</sub>
+
+<a href="https://patossaur.itch.io/night-ward"><img src="https://img.shields.io/badge/buy%20on%20itch.io%20%C2%B7%20%245-FFC83D?style=for-the-badge&logo=itchdotio&logoColor=120E14" alt="Buy on itch.io for $5"></a>
 </td>
 </tr>
 </table>
