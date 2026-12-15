@@ -93,6 +93,21 @@ A voxel loot roguelite about opening chests: crack open islands full of chests a
 <a href="https://patossaur.itch.io/chestbound"><img src="https://img.shields.io/badge/buy%20on%20itch.io%20%C2%B7%20%241.90-FFC83D?style=for-the-badge&logo=itchdotio&logoColor=120E14" alt="Buy on itch.io for $1.90"></a>
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Patossaurus/magus-vs-zombies-jogo"><img src="https://raw.githubusercontent.com/Patossaurus/magus-vs-zombies-jogo/main/fotos/04-morbida-legion.jpg" alt="A young necromancer in a moonlit cemetery, glowing skulls of her undead legion around her as a horde of zombies closes in."></a>
+
+### [Magus vs Zombies](https://github.com/Patossaurus/magus-vs-zombies-jogo)
+
+A cartoon horror horde survivor: one night, one wizard, far too many dead. Eight odd wizards with spells that cast themselves, five maps and six bosses to last until dawn.
+
+<sub>Windows and Mac · in English and Brazilian Portuguese · in development · free demo</sub>
+
+<a href="https://patossaur.itch.io/magus-vs-zombies"><img src="https://img.shields.io/badge/buy%20on%20itch.io%20%C2%B7%20%245-FFC83D?style=for-the-badge&logo=itchdotio&logoColor=120E14" alt="Buy on itch.io for $5"></a>
+</td>
+<td width="50%" valign="top">
+</td>
+</tr>
 </table>
 
 ## 🔧 In development
