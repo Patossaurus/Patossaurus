@@ -117,6 +117,21 @@ A clinical horror game played at a desk: seven nights as the night-shift doctor 
 <a href="https://patossaur.itch.io/night-ward"><img src="https://img.shields.io/badge/buy%20on%20itch.io%20%C2%B7%20%245-FFC83D?style=for-the-badge&logo=itchdotio&logoColor=120E14" alt="Buy on itch.io for $5"></a>
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Patossaurus/the-hatch-and-the-haggler-jogo"><img src="https://raw.githubusercontent.com/Patossaurus/the-hatch-and-the-haggler-jogo/main/fotos/ring-strike.gif" alt="First-person ring combat against the Gorgon: the pointer hits white sections and big numbers pop."></a>
+
+### [The Hatch &amp; The Haggler](https://github.com/Patossaurus/the-hatch-and-the-haggler-jogo)
+
+A dungeon crawler that starts at the merchant's counter. Pack the bag, haggle and go down the hatch: ten dungeons, six heroes, a combat ring and the Nightmare at the bottom.
+
+<sub>Windows and Mac · in English and Brazilian Portuguese · in development · free demo</sub>
+
+<a href="https://patossaur.itch.io/the-hatch-and-the-haggler"><img src="https://img.shields.io/badge/buy%20on%20itch.io%20%C2%B7%20%245-FFC83D?style=for-the-badge&logo=itchdotio&logoColor=120E14" alt="Buy on itch.io for $5"></a>
+</td>
+<td width="50%" valign="top">
+</td>
+</tr>
 </table>
 
 ## 🔧 In development
@@ -152,12 +167,6 @@ Incremental cosmic horror: a night courier turns the worst job in the world into
 
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/Patossaurus/the-hatch-and-the-haggler-jogo"><img src="https://raw.githubusercontent.com/Patossaurus/the-hatch-and-the-haggler-jogo/main/fotos/03-the-ring.gif" alt="First-person ring combat against a skeleton guard: a pointer spins around a ring with white and red sections, and hits pop big numbers." width="100%"></a>
-
-### [THE HATCH & THE HAGGLER](https://github.com/Patossaurus/the-hatch-and-the-haggler-jogo)
-
-A dungeon crawler that starts at the merchant's counter. Pack your bag, haggle, and go down the hatch: ten dungeons, ten bosses and a combat ring that punishes bad timing.
-
 </td>
 </tr>
 </table>
