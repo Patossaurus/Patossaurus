@@ -82,7 +82,7 @@ A voxel loot roguelite about opening chests: crack open islands full of chests a
 <a href="https://patossaur.itch.io/chestbound"><img src="https://img.shields.io/badge/buy%20on%20itch.io%20%C2%B7%20%241.90-FFC83D?style=for-the-badge&logo=itchdotio&logoColor=120E14" alt="Buy on itch.io for $1.90"></a>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/Patossaurus/magus-vs-zombies-jogo"><img src="https://raw.githubusercontent.com/Patossaurus/magus-vs-zombies-jogo/main/fotos/04-morbida-legion.jpg" alt="A young necromancer in a moonlit cemetery, glowing skulls of her undead legion around her as a horde of zombies closes in."></a>
+<a href="https://github.com/Patossaurus/magus-vs-zombies-jogo"><img src="https://raw.githubusercontent.com/Patossaurus/magus-vs-zombies-jogo/main/fotos/team-building.jpg" alt="Satirical group photo: eight bored wizards pose with a crowd of zombies under a banner that says 1st annual team building. A tombstone reads days without a bite: 0, and a late zombie runs in shouting wait for me."></a>
 
 ### [Magus vs Zombies](https://github.com/Patossaurus/magus-vs-zombies-jogo)
 
