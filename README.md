@@ -23,102 +23,6 @@ UX/UI designer from Sorocaba, Brazil. I've spent the last few years designing so
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/Patossaurus/hellcome-to-transylvania-jogo"><img src="https://raw.githubusercontent.com/Patossaurus/hellcome-to-transylvania-jogo/main/fotos/computador.gif" alt="The front desk of the monster hotel: a ghost in a top hat at the counter, old monitors and a rubber duck on top of the left monitor."></a>
-
-### [Hellcome to Transylvania](https://github.com/Patossaurus/hellcome-to-transylvania-jogo)
-
-Front-desk horror at a monsters-only hotel. The problem is the impostors, who copy the guests' faces and wait, very politely, for you to hand over the key.
-
-<sub>Windows · in Brazilian Portuguese · 🦆 Spot the duck on top of the monitor.</sub>
-
-<a href="https://patossaur.itch.io/hellcome-to-transylvania"><img src="https://img.shields.io/badge/buy%20on%20itch.io%20%C2%B7%20%245-FFC83D?style=for-the-badge&logo=itchdotio&logoColor=120E14" alt="Buy on itch.io for $5"></a>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/Patossaurus/frequencia-nacional-jogo"><img src="https://raw.githubusercontent.com/Patossaurus/frequencia-nacional-jogo/main/fotos/sala.jpg" alt="The control room full of CRT monitors, with Seu Nonato holding a makeshift radio antenna."></a>
-
-### [Frequência Nacional](https://github.com/Patossaurus/frequencia-nacional-jogo)
-
-Satirical strategy: start with an old transmitter in a basement in Minas Gerais and fight for all 27 states to control what Brazil believes.
-
-<sub>Windows and Mac · in Brazilian Portuguese</sub>
-
-<a href="https://patossaur.itch.io/frequencia-nacional"><img src="https://img.shields.io/badge/buy%20on%20itch.io%20%C2%B7%20%245-FFC83D?style=for-the-badge&logo=itchdotio&logoColor=120E14" alt="Buy on itch.io for $5"></a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/Patossaurus/last-stop-jogo"><img src="https://raw.githubusercontent.com/Patossaurus/last-stop-jogo/main/fotos/pull-the-lever.gif" alt="The conductor's cabin at night: Evaristo, an old man in a suit, at the desk with his ticket, the lever that opens the outside door and a rubber duck on top of the camera monitor."></a>
-
-### [LAST STOP](https://github.com/Patossaurus/last-stop-jogo)
-
-Psychological inspection horror: seven nights as the conductor of a train that can't stop. Some passengers come back from the water with the same face, the same name and the same ticket.
-
-<sub>Windows and Mac · in English and Brazilian Portuguese · 🦆 Spot the duck on top of the camera monitor.</sub>
-
-<a href="https://patossaur.itch.io/last-stop"><img src="https://img.shields.io/badge/buy%20on%20itch.io%20%C2%B7%20%245-FFC83D?style=for-the-badge&logo=itchdotio&logoColor=120E14" alt="Buy on itch.io for $5"></a>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/Patossaurus/cinder-snake-jogo"><img src="https://raw.githubusercontent.com/Patossaurus/cinder-snake-jogo/main/fotos/03-frostfield-boss.jpg" alt="A long green snake coiling around the Quartz Bear boss on a snowy, fire-lit arena."></a>
-
-### [Cinder Snake](https://github.com/Patossaurus/cinder-snake-jogo)
-
-A snake roguelite with a fire-lit miniature look: grow in a procedural world, pick mutations and loop around the ten shrine bosses to bring them down.
-
-<sub>Windows and Mac · in English and Brazilian Portuguese</sub>
-
-<a href="https://patossaur.itch.io/cinder-snake"><img src="https://img.shields.io/badge/buy%20on%20itch.io%20%C2%B7%20%242.90-FFC83D?style=for-the-badge&logo=itchdotio&logoColor=120E14" alt="Buy on itch.io for $2.90"></a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/Patossaurus/torment-aliens-jogo"><img src="https://raw.githubusercontent.com/Patossaurus/torment-aliens-jogo/main/fotos/the-horde.gif" alt="A guardian in plate armour in the middle of a horde of many-legged invaders, purple and gold skills bursting around him on the stones of a fortress."></a>
-
-### [Torment Aliens](https://github.com/Patossaurus/torment-aliens-jogo)
-
-A horde-survival roguelite in a besieged medieval fortress: something fell from the sky on Valterra, and every night the guardians climb out of the well to hold the walls until dawn.
-
-<sub>Windows and Mac · in English and Brazilian Portuguese · in development</sub>
-
-<a href="https://patossaur.itch.io/torment-aliens"><img src="https://img.shields.io/badge/buy%20on%20itch.io%20%C2%B7%20%242.90-FFC83D?style=for-the-badge&logo=itchdotio&logoColor=120E14" alt="Buy on itch.io for $2.90"></a>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/Patossaurus/chestbound-jogo"><img src="https://raw.githubusercontent.com/Patossaurus/chestbound-jogo/main/fotos/01-mimic-king.jpg" alt="A voxel hero hitting the giant Mimic King chest, huge damage numbers popping over the lock."></a>
-
-### [Chestbound](https://github.com/Patossaurus/chestbound-jogo)
-
-A voxel loot roguelite about opening chests: crack open islands full of chests and mimics, grow a 556-node talent tree and take down eight guardians.
-
-<sub>Windows and Mac · in English and Brazilian Portuguese · free demo in the browser</sub>
-
-<a href="https://patossaur.itch.io/chestbound"><img src="https://img.shields.io/badge/buy%20on%20itch.io%20%C2%B7%20%241.90-FFC83D?style=for-the-badge&logo=itchdotio&logoColor=120E14" alt="Buy on itch.io for $1.90"></a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/Patossaurus/magus-vs-zombies-jogo"><img src="https://raw.githubusercontent.com/Patossaurus/magus-vs-zombies-jogo/main/fotos/04-morbida-legion.jpg" alt="A young necromancer in a moonlit cemetery, glowing skulls of her undead legion around her as a horde of zombies closes in."></a>
-
-### [Magus vs Zombies](https://github.com/Patossaurus/magus-vs-zombies-jogo)
-
-A cartoon horror horde survivor: one night, one wizard, far too many dead. Eight odd wizards with spells that cast themselves, five maps and six bosses to last until dawn.
-
-<sub>Windows and Mac · in English and Brazilian Portuguese · in development · free demo</sub>
-
-<a href="https://patossaur.itch.io/magus-vs-zombies"><img src="https://img.shields.io/badge/buy%20on%20itch.io%20%C2%B7%20%245-FFC83D?style=for-the-badge&logo=itchdotio&logoColor=120E14" alt="Buy on itch.io for $5"></a>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/Patossaurus/night-ward-jogo"><img src="https://raw.githubusercontent.com/Patossaurus/night-ward-jogo/main/fotos/penlight.gif" alt="A gloved hand shines a penlight into a patient's eyes while a stopwatch counts how long the pupil takes to close."></a>
-
-### [Night Ward](https://github.com/Patossaurus/night-ward-jogo)
-
-A clinical horror game played at a desk: seven nights as the night-shift doctor of a small clinic under a silent ship. Talk, examine, compare and sign. Forty patients, five endings.
-
-<sub>Windows · in Brazilian Portuguese</sub>
-
-<a href="https://patossaur.itch.io/night-ward"><img src="https://img.shields.io/badge/buy%20on%20itch.io%20%C2%B7%20%245-FFC83D?style=for-the-badge&logo=itchdotio&logoColor=120E14" alt="Buy on itch.io for $5"></a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
 <a href="https://github.com/Patossaurus/the-hatch-and-the-haggler-jogo"><img src="https://raw.githubusercontent.com/Patossaurus/the-hatch-and-the-haggler-jogo/main/fotos/ring-strike.gif" alt="First-person ring combat against the Gorgon: the pointer hits white sections and big numbers pop."></a>
 
 ### [The Hatch &amp; The Haggler](https://github.com/Patossaurus/the-hatch-and-the-haggler-jogo)
@@ -130,6 +34,78 @@ A dungeon crawler that starts at the merchant's counter. Pack the bag, haggle an
 <a href="https://patossaur.itch.io/the-hatch-and-the-haggler"><img src="https://img.shields.io/badge/buy%20on%20itch.io%20%C2%B7%20%245-FFC83D?style=for-the-badge&logo=itchdotio&logoColor=120E14" alt="Buy on itch.io for $5"></a>
 </td>
 <td width="50%" valign="top">
+<a href="https://github.com/Patossaurus/hellcome-to-transylvania-jogo"><img src="https://raw.githubusercontent.com/Patossaurus/hellcome-to-transylvania-jogo/main/fotos/computador.gif" alt="The front desk of the monster hotel: a ghost in a top hat at the counter, old monitors and a rubber duck on top of the left monitor."></a>
+
+### [Hellcome to Transylvania](https://github.com/Patossaurus/hellcome-to-transylvania-jogo)
+
+Front-desk horror at a monsters-only hotel. The problem is the impostors, who copy the guests' faces and wait, very politely, for you to hand over the key.
+
+<sub>Windows · in Brazilian Portuguese · 🦆 Spot the duck on top of the monitor.</sub>
+
+<a href="https://patossaur.itch.io/hellcome-to-transylvania"><img src="https://img.shields.io/badge/buy%20on%20itch.io%20%C2%B7%20%245-FFC83D?style=for-the-badge&logo=itchdotio&logoColor=120E14" alt="Buy on itch.io for $5"></a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Patossaurus/cinder-snake-jogo"><img src="https://raw.githubusercontent.com/Patossaurus/cinder-snake-jogo/main/fotos/03-frostfield-boss.jpg" alt="A long green snake coiling around the Quartz Bear boss on a snowy, fire-lit arena."></a>
+
+### [Cinder Snake](https://github.com/Patossaurus/cinder-snake-jogo)
+
+A snake roguelite with a fire-lit miniature look: grow in a procedural world, pick mutations and loop around the ten shrine bosses to bring them down.
+
+<sub>Windows and Mac · in English and Brazilian Portuguese</sub>
+
+<a href="https://patossaur.itch.io/cinder-snake"><img src="https://img.shields.io/badge/buy%20on%20itch.io%20%C2%B7%20%242.90-FFC83D?style=for-the-badge&logo=itchdotio&logoColor=120E14" alt="Buy on itch.io for $2.90"></a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Patossaurus/torment-aliens-jogo"><img src="https://raw.githubusercontent.com/Patossaurus/torment-aliens-jogo/main/fotos/the-horde.gif" alt="A guardian in plate armour in the middle of a horde of many-legged invaders, purple and gold skills bursting around him on the stones of a fortress."></a>
+
+### [Torment Aliens](https://github.com/Patossaurus/torment-aliens-jogo)
+
+A horde-survival roguelite in a besieged medieval fortress: something fell from the sky on Valterra, and every night the guardians climb out of the well to hold the walls until dawn.
+
+<sub>Windows and Mac · in English and Brazilian Portuguese · in development</sub>
+
+<a href="https://patossaur.itch.io/torment-aliens"><img src="https://img.shields.io/badge/buy%20on%20itch.io%20%C2%B7%20%242.90-FFC83D?style=for-the-badge&logo=itchdotio&logoColor=120E14" alt="Buy on itch.io for $2.90"></a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Patossaurus/chestbound-jogo"><img src="https://raw.githubusercontent.com/Patossaurus/chestbound-jogo/main/fotos/01-mimic-king.jpg" alt="A voxel hero hitting the giant Mimic King chest, huge damage numbers popping over the lock."></a>
+
+### [Chestbound](https://github.com/Patossaurus/chestbound-jogo)
+
+A voxel loot roguelite about opening chests: crack open islands full of chests and mimics, grow a 556-node talent tree and take down eight guardians.
+
+<sub>Windows and Mac · in English and Brazilian Portuguese · free demo in the browser</sub>
+
+<a href="https://patossaur.itch.io/chestbound"><img src="https://img.shields.io/badge/buy%20on%20itch.io%20%C2%B7%20%241.90-FFC83D?style=for-the-badge&logo=itchdotio&logoColor=120E14" alt="Buy on itch.io for $1.90"></a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Patossaurus/magus-vs-zombies-jogo"><img src="https://raw.githubusercontent.com/Patossaurus/magus-vs-zombies-jogo/main/fotos/04-morbida-legion.jpg" alt="A young necromancer in a moonlit cemetery, glowing skulls of her undead legion around her as a horde of zombies closes in."></a>
+
+### [Magus vs Zombies](https://github.com/Patossaurus/magus-vs-zombies-jogo)
+
+A cartoon horror horde survivor: one night, one wizard, far too many dead. Eight odd wizards with spells that cast themselves, five maps and six bosses to last until dawn.
+
+<sub>Windows and Mac · in English and Brazilian Portuguese · in development · free demo</sub>
+
+<a href="https://patossaur.itch.io/magus-vs-zombies"><img src="https://img.shields.io/badge/buy%20on%20itch.io%20%C2%B7%20%245-FFC83D?style=for-the-badge&logo=itchdotio&logoColor=120E14" alt="Buy on itch.io for $5"></a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Patossaurus/night-ward-jogo"><img src="https://raw.githubusercontent.com/Patossaurus/night-ward-jogo/main/fotos/penlight.gif" alt="A gloved hand shines a penlight into a patient's eyes while a stopwatch counts how long the pupil takes to close."></a>
+
+### [Night Ward](https://github.com/Patossaurus/night-ward-jogo)
+
+A clinical horror game played at a desk: seven nights as the night-shift doctor of a small clinic under a silent ship. Talk, examine, compare and sign. Forty patients, five endings.
+
+<sub>Windows · in Brazilian Portuguese</sub>
+
+<a href="https://patossaur.itch.io/night-ward"><img src="https://img.shields.io/badge/buy%20on%20itch.io%20%C2%B7%20%245-FFC83D?style=for-the-badge&logo=itchdotio&logoColor=120E14" alt="Buy on itch.io for $5"></a>
+</td>
+<td width="50%" valign="top">
 </td>
 </tr>
 </table>
@@ -139,6 +115,30 @@ A dungeon crawler that starts at the merchant's counter. Pack the bag, haggle an
 <sub>Sneak peeks of games that are still on the workbench.</sub>
 
 <table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Patossaurus/last-stop-jogo"><img src="https://raw.githubusercontent.com/Patossaurus/last-stop-jogo/main/fotos/pull-the-lever.gif" alt="The conductor's cabin at night: Evaristo, an old man in a suit, at the desk with his ticket, the lever that opens the outside door and a rubber duck on top of the camera monitor."></a>
+
+### [LAST STOP](https://github.com/Patossaurus/last-stop-jogo)
+
+Psychological inspection horror: seven nights as the conductor of a train that can't stop. Some passengers come back from the water with the same face, the same name and the same ticket.
+
+<sub>Windows and Mac · in English and Brazilian Portuguese · 🦆 Spot the duck on top of the camera monitor.</sub>
+
+<a href="https://patossaur.itch.io/last-stop"><img src="https://img.shields.io/badge/support%20on%20itch.io%20%C2%B7%20%245-FFC83D?style=for-the-badge&logo=itchdotio&logoColor=120E14" alt="Support the developer on itch.io, suggested value $5"></a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Patossaurus/frequencia-nacional-jogo"><img src="https://raw.githubusercontent.com/Patossaurus/frequencia-nacional-jogo/main/fotos/sala.jpg" alt="The control room full of CRT monitors, with Seu Nonato holding a makeshift radio antenna."></a>
+
+### [Frequência Nacional](https://github.com/Patossaurus/frequencia-nacional-jogo)
+
+Satirical strategy: start with an old transmitter in a basement in Minas Gerais and fight for all 27 states to control what Brazil believes.
+
+<sub>Windows and Mac · in Brazilian Portuguese</sub>
+
+<a href="https://patossaur.itch.io/frequencia-nacional"><img src="https://img.shields.io/badge/support%20on%20itch.io%20%C2%B7%20%245-FFC83D?style=for-the-badge&logo=itchdotio&logoColor=120E14" alt="Support the developer on itch.io, suggested value $5"></a>
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 <img src="assets/em-desenvolvimento/the-last-lighthouse.gif" alt="A hand bangs on the lighthouse glass, a ship lists and sinks between the rocks, the glass cracks and a creature screams.">
