@@ -40,7 +40,7 @@ A dungeon crawler that starts at the merchant's counter. Pack the bag, haggle an
 
 Front-desk horror at a monsters-only hotel. The problem is the impostors, who copy the guests' faces and wait, very politely, for you to hand over the key.
 
-<sub>Windows · in Brazilian Portuguese · 🦆 Spot the duck on top of the monitor.</sub>
+<sub>Windows · in English and Brazilian Portuguese · free demo · 🦆 Spot the duck on top of the monitor.</sub>
 
 <a href="https://patossaur.itch.io/hellcome-to-transylvania"><img src="https://img.shields.io/badge/buy%20on%20itch.io%20%C2%B7%20%245-FFC83D?style=for-the-badge&logo=itchdotio&logoColor=120E14" alt="Buy on itch.io for $5"></a>
 </td>
@@ -125,7 +125,9 @@ Psychological inspection horror: seven nights as the conductor of a train that c
 
 <sub>Windows and Mac · in English and Brazilian Portuguese · 🦆 Spot the duck on top of the camera monitor.</sub>
 
-<a href="https://patossaur.itch.io/last-stop"><img src="https://img.shields.io/badge/support%20on%20itch.io%20%C2%B7%20%245-FFC83D?style=for-the-badge&logo=itchdotio&logoColor=120E14" alt="Support the developer on itch.io, suggested value $5"></a>
+<sub>Not for sale yet. The $1 is optional, only supports development and does not include the game. The soundtrack is free.</sub>
+
+<a href="https://patossaur.itch.io/last-stop"><img src="https://img.shields.io/badge/support%20on%20itch.io%20%C2%B7%20%241-FFC83D?style=for-the-badge&logo=itchdotio&logoColor=120E14" alt="Support the developer on itch.io, suggested value $1, game not included"></a>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/Patossaurus/frequencia-nacional-jogo"><img src="https://raw.githubusercontent.com/Patossaurus/frequencia-nacional-jogo/main/fotos/sala.jpg" alt="The control room full of CRT monitors, with Seu Nonato holding a makeshift radio antenna."></a>
@@ -136,7 +138,9 @@ Satirical strategy: start with an old transmitter in a basement in Minas Gerais 
 
 <sub>Windows and Mac · in Brazilian Portuguese</sub>
 
-<a href="https://patossaur.itch.io/frequencia-nacional"><img src="https://img.shields.io/badge/support%20on%20itch.io%20%C2%B7%20%245-FFC83D?style=for-the-badge&logo=itchdotio&logoColor=120E14" alt="Support the developer on itch.io, suggested value $5"></a>
+<sub>Not for sale yet. The $1 is optional, only supports development and does not include the game. The soundtrack is free.</sub>
+
+<a href="https://patossaur.itch.io/frequencia-nacional"><img src="https://img.shields.io/badge/support%20on%20itch.io%20%C2%B7%20%241-FFC83D?style=for-the-badge&logo=itchdotio&logoColor=120E14" alt="Support the developer on itch.io, suggested value $1, game not included"></a>
 </td>
 </tr>
 <tr>
