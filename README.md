@@ -47,6 +47,17 @@ Front-desk horror at a monsters-only hotel. The problem is the impostors, who co
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://github.com/Patossaurus/hex-keys-jogo"><img src="https://raw.githubusercontent.com/Patossaurus/hex-keys-jogo/main/fotos/fireball.gif" alt="The word FIREBALL is typed between two hands and a horde catches fire on a rainy street."></a>
+
+### [HEX KEYS](https://github.com/Patossaurus/hex-keys-jogo)
+
+A first-person typing game. The horde walks out of the fog and every letter you type is a blow. Miss one and the word empties.
+
+<sub>Windows and Mac · in English and Brazilian Portuguese · free demo in the browser</sub>
+
+<a href="https://patossaur.itch.io/hex-keys"><img src="https://img.shields.io/badge/buy%20on%20itch.io%20%C2%B7%20%245-FFC83D?style=for-the-badge&logo=itchdotio&logoColor=120E14" alt="Buy on itch.io for $5"></a>
+</td>
+<td width="50%" valign="top">
 <a href="https://github.com/Patossaurus/monsters-gambit-jogo"><img src="https://raw.githubusercontent.com/Patossaurus/monsters-gambit-jogo/main/fotos/baroness.gif" alt="A cloud of bats turns into the Baroness, who sits down at a candlelit chessboard."></a>
 
 ### [Monster's Gambit](https://github.com/Patossaurus/monsters-gambit-jogo)
@@ -57,6 +68,8 @@ Chess where the cards rule, against fourteen monsters who cheat. In a gambit you
 
 <a href="https://patossaur.itch.io/monsters-gambit"><img src="https://img.shields.io/badge/buy%20on%20itch.io%20%C2%B7%20%245-FFC83D?style=for-the-badge&logo=itchdotio&logoColor=120E14" alt="Buy on itch.io for $5"></a>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/Patossaurus/cinder-snake-jogo"><img src="https://raw.githubusercontent.com/Patossaurus/cinder-snake-jogo/main/fotos/03-frostfield-boss.jpg" alt="A long green snake coiling around the Quartz Bear boss on a snowy, fire-lit arena."></a>
 
@@ -68,8 +81,6 @@ A snake roguelite with a fire-lit miniature look: grow in a procedural world, pi
 
 <a href="https://patossaur.itch.io/cinder-snake"><img src="https://img.shields.io/badge/buy%20on%20itch.io%20%C2%B7%20%242.90-FFC83D?style=for-the-badge&logo=itchdotio&logoColor=120E14" alt="Buy on itch.io for $2.90"></a>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/Patossaurus/torment-aliens-jogo"><img src="https://raw.githubusercontent.com/Patossaurus/torment-aliens-jogo/main/fotos/the-horde.gif" alt="A guardian in plate armour in the middle of a horde of many-legged invaders, purple and gold skills bursting around him on the stones of a fortress."></a>
 
@@ -81,6 +92,8 @@ A horde-survival roguelite in a besieged medieval fortress: something fell from 
 
 <a href="https://patossaur.itch.io/torment-aliens"><img src="https://img.shields.io/badge/buy%20on%20itch.io%20%C2%B7%20%242.90-FFC83D?style=for-the-badge&logo=itchdotio&logoColor=120E14" alt="Buy on itch.io for $2.90"></a>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/Patossaurus/chestbound-jogo"><img src="https://raw.githubusercontent.com/Patossaurus/chestbound-jogo/main/fotos/01-mimic-king.jpg" alt="A voxel hero hitting the giant Mimic King chest, huge damage numbers popping over the lock."></a>
 
@@ -92,8 +105,6 @@ A voxel loot roguelite about opening chests: crack open islands full of chests a
 
 <a href="https://patossaur.itch.io/chestbound"><img src="https://img.shields.io/badge/buy%20on%20itch.io%20%C2%B7%20%241.90-FFC83D?style=for-the-badge&logo=itchdotio&logoColor=120E14" alt="Buy on itch.io for $1.90"></a>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/Patossaurus/magus-vs-zombies-jogo"><img src="https://raw.githubusercontent.com/Patossaurus/magus-vs-zombies-jogo/main/fotos/team-building.jpg" alt="Satirical group photo: eight bored wizards pose with a crowd of zombies under a banner that says 1st annual team building. A tombstone reads days without a bite: 0, and a late zombie runs in shouting wait for me."></a>
 
@@ -105,6 +116,8 @@ A cartoon horror horde survivor: one night, one wizard, far too many dead. Eight
 
 <a href="https://patossaur.itch.io/magus-vs-zombies"><img src="https://img.shields.io/badge/buy%20on%20itch.io%20%C2%B7%20%245-FFC83D?style=for-the-badge&logo=itchdotio&logoColor=120E14" alt="Buy on itch.io for $5"></a>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/Patossaurus/night-ward-jogo"><img src="https://raw.githubusercontent.com/Patossaurus/night-ward-jogo/main/fotos/penlight.gif" alt="A gloved hand shines a penlight into a patient's eyes while a stopwatch counts how long the pupil takes to close."></a>
 
@@ -116,6 +129,7 @@ A clinical horror game played at a desk: seven nights as the night-shift doctor 
 
 <a href="https://patossaur.itch.io/night-ward"><img src="https://img.shields.io/badge/buy%20on%20itch.io%20%C2%B7%20%245-FFC83D?style=for-the-badge&logo=itchdotio&logoColor=120E14" alt="Buy on itch.io for $5"></a>
 </td>
+<td width="50%" valign="top"></td>
 </tr>
 </table>
 
