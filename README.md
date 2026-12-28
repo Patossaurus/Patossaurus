@@ -140,13 +140,13 @@ A clinical horror game played at a desk: seven nights as the night-shift doctor 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/Patossaurus/farmageddon-jogo"><img src="https://raw.githubusercontent.com/Patossaurus/farmageddon-jogo/main/fotos/rope.gif" alt="First person at night on a farm: a cow rises in the beam of a ship, and the player throws a rope and pulls her back down."></a>
+<a href="https://github.com/Patossaurus/farmageddon-jogo"><img src="https://raw.githubusercontent.com/Patossaurus/farmageddon-jogo/main/fotos/pan.gif" alt="First person at night on a farm: a tall gray alien walks up to the player and gets hit with a frying pan."></a>
 
 ### [FARMAGEDDON](https://github.com/Patossaurus/farmageddon-jogo)
 
-First-person survival horror on a Brazilian farm, October 1996. One to four players work the land by day and hold it at night, when they come down for the cattle.
+First-person horror with physical comedy on a Brazilian farm. Aliens come down at night, and you fill the truck with them to meet the quota before 5 a.m. Rebuilt from scratch in December 2026.
 
-<sub>Windows and Mac · in English</sub>
+<sub>Runs solo on Mac today, in Brazilian Portuguese · co-op, Windows and English are planned</sub>
 
 <sub>Not for sale yet. The $1 is optional, only supports development and does not include the game.</sub>
 
